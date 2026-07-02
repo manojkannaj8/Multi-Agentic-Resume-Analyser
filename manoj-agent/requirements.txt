@@ -1,0 +1,10 @@
+# AI-Powered Resume Screening Tool — Dependencies
+# Pinned for local (HP Victus, RTX 4050 6GB) + AWS EC2 deployment
+
+crewai[tools]>=1.14.0
+pdfplumber>=0.11.0
+PyPDF2>=3.0.0
+streamlit>=1.35.0
+python-dotenv>=1.0.0
+litellm>=1.40.0
+pydantic>=2.0.0
