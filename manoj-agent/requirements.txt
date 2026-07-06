@@ -5,6 +5,8 @@ streamlit>=1.35.0
 python-dotenv>=1.0.0
 litellm>=1.40.0
 pydantic>=2.0.0
+langfuse
+openinference-instrumentation-crewai
 
 # AWS Deployment & Hidden Dependencies (CrewAI/Streamlit on EC2/AL2)
 pysqlite3-binary>=0.5.2
